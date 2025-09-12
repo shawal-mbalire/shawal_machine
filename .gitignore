@@ -5,8 +5,8 @@
 # Executables
 *.exe
 *.out
-battery_management_system
-simple_state_machine
+examples/battery_management_system/battery_management_system
+examples/simple_state_machine/simple_state_machine
 
 # Debug files
 *.dSYM/
